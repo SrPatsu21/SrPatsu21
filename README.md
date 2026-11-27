@@ -161,17 +161,16 @@ Docker is one of the tools I use regularly in my development workflow. I work wi
 
 ## 🔧 Other Technologies & Tools
 
-- Arduino.
-- IoT fundamentals.
-- LaTeX.
-- Swagger.
-- VS Code extension development (I did a fork customization).
-- Figma.
-- draw.io.
-- Adobe Photoshop.
-- Adobe Premiere Pro.
-- GIMP.
-- Blender (basic).
+- **Graphics & Performance Profiling:** NVIDIA Nsight Systems, NVIDIA Nsight Graphics, NVLM.
+- **Productivity & Data Analysis:** Google Sheets.
+- **Machine Learning & Data Mining:** WEKA (basic experience).
+- **Embedded Systems:** Arduino.
+- **IoT:** IoT fundamentals.
+- **Documentation & API Tools:** LaTeX, Swagger.
+- **Development Tools:** VS Code extension development (I did a fork customization).
+- **Design & Graphics:** Figma, draw.io, Adobe Photoshop, GIMP.
+- **Video Editing:** Adobe Premiere Pro.
+- **3D Modeling:** Blender (basic).
 
 ## 🖥️ Technical Background
 
