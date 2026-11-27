@@ -1,24 +1,64 @@
-<!-- Banner https://capsule-render.vercel.app/ -->
+ <!-- Banner https://capsule-render.vercel.app/ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=2666bc&text=SrPatsu21&textBg=false&section=footer&reversal=true&fontAlign=50&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=75" />
 </p>
 
-I am a developer focused on **C, C++, Node.js**, I also work with **Java**, **Docker** environments, DevOps tools, and **Vulkan**.
+<h3 align="center">
+  <i>"Performance is user respect."</i>
+</h3>
 
-## 🚀 About Me
-- 🔧 Systems Developer (C & C++)
-- 🧩 Node.js (Express & React) for APIs and automations
-- ☕ Experience with Java
-- 🐳 Docker & containerization
-- 📫 How to reach me: paulosergiopierdona@gmail.com
-- 🧪 Curious about kernel, low-level programming
-- 🤔 I’m looking for help with my Vulkan project
-- 🌱 I’m currently learning C++, Vulkan
-- 🔭 I’m currently working on my final project (TCC)
+<p align="center">
+  Software Engineer | C/C++ | Vulkan | Linux | Docker
+</p>
 
 ---
 
-<h3>📊 Statistics</h2>
+## 🚀 About Me
+
+I'm a Computer Science developer focused on **C/C++**, systems programming, and graphics development. I'm currently building **Apotheosis**, my own graphics engine using **Vulkan**, exploring rendering architecture, GPU programming, performance optimization, and low-level software design.
+
+I'm passionate about **Linux, Docker, open-source software**, and understanding how systems work under the hood. I also have experience with backend development, databases, networking, automation, and software infrastructure.
+
+Currently, I'm exploring **local AI models, AI-assisted development, and AI agent orchestration**.
+
+Beyond technology, I grew up in a rural environment, which gave me practical knowledge of agricultural activities. I also have a personal interest in **meliponiculture (stingless bee keeping)**.
+
+- 📫 **Contact:** paulosergiopierdona@gmail.com
+- 🎮 **Main project:** [Apotheosis](https://github.com/SrPatsu21)
+- 🐧 **Operating Systems:** Arch Linux & Ubuntu
+- 🐳 **Docker Hub:** [hub.docker.com/u/srpatsu21](https://hub.docker.com/u/srpatsu21)
+
+---
+
+## 🎮 Featured Project — Apotheosis
+
+**Apotheosis** is my ongoing project to develop a graphics engine using Vulkan.
+
+It is a long-term project through which I explore graphics programming, rendering architecture, GPU programming, low-level development, and software engineering.
+
+- **Languages & Technologies:** C++, Vulkan
+- **Focus:** Graphics programming, rendering systems, performance, and architecture.
+- **Repository:** [Apotheosis](https://github.com/SrPatsu21)
+
+I'm building Apotheosis to deepen my understanding of graphics programming and the underlying concepts behind modern rendering systems, while continuously experimenting with architecture, tools, and development workflows.
+
+---
+
+## 🐳 Docker & Containerization
+
+Docker is one of the tools I use regularly in my development workflow. I work with containerized environments, development tooling, and reproducible setups, including environments for building and working with Vulkan.
+
+- Docker image development and maintenance.
+- Containerized development and build environments.
+- Experience with Docker, Podman, and Portainer.
+- Familiarity with container orchestration concepts and OpenShift.
+
+**Docker Hub:** [SrPatsu21](https://hub.docker.com/repositories/srpatsu21)
+
+---
+
+## 📊 Statistics
+
 <table align="center" border="0" style="border: none;">
   <tr>
     <!-- LANGUAGES -->
@@ -49,40 +89,129 @@ I am a developer focused on **C, C++, Node.js**, I also work with **Java**, **Do
   </tr>
 </table>
 
-<h3>📆 Activity Chart</h3>
+### 📆 Activity Chart
+
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=SrPatsu21&theme=github-dark&hide_border=true&area=true&custom_title=Minha%20Atividade%20no%20GitHub"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=SrPatsu21&theme=github-dark&hide_border=true&area=true&custom_title=GitHub%20Activity"
     alt="GitHub Activity Graph"
   />
 </div>
 
-<hr>
+---
 
-# 🧠 Skills & Tecnologias
+# 🧠 Skills & Technologies
 
-### 💻 Languages
-C • C++ • Node.js • Java
+## 💻 Systems & Programming
 
-### 🛠 Tools
-docker • git • Linux • GCC/Clang • Make/CMake • draw.oi • vscode • Figma • swagger
+- **C & C++** — Systems programming, low-level development, multithreading, object-oriented programming, and software design.
+- **Vulkan** — Graphics programming and ongoing graphics engine development.
+- **Java** — Application development and object-oriented programming.
+- **JavaScript** — Backend development, scripting, and application development.
+- **Bash** — Shell scripting and automation.
+- **XML & JSON** — Data representation and interchange.
 
-Of course, there are other tools I know how to use, but they're not my area of ​​expertise.
+## 🐧 Linux, Containers & Infrastructure
+
+- **Operating Systems:** Arch Linux, Ubuntu.
+- **Containers:** Docker, Podman.
+- **Container Management:** Portainer.
+- **Virtualization:** VMware, VirtualBox.
+- **Web Infrastructure:** Nginx.
+- **Networking:** TCP/IP, UDP, OSI model, DNS, firewalls, ZeroTier.
+- **CI/CD:** Fundamentals and ongoing practical development.
+- **Monitoring:** Prometheus.
+- **Version Control:** Git, Forgejo, GitHub.
+- **Build Systems:** GCC, Clang, Make, CMake.
+
+## 🌐 Backend & Web Development
+
+- **Backend:** Node.js, Express.js, REST APIs, SOAP, Web Services.
+- **Frontend:** React.js, HTML, HTML5, CSS, Bootstrap.
+- **Desktop Applications:** Electron.js.
+- **Templating:** Pug.js.
+- **Other:** PHP (basic), Django (previous experience).
+
+## 🗄️ Databases
+
+- MongoDB.
+- MySQL.
+- PostgreSQL.
+- PL/SQL (basic).
+
+## 🧪 Software Engineering & Quality
+
+- Object-Oriented Programming.
+- Low-Level Design.
+- Multithreading.
+- Microservices Architecture.
+- Automation & Scripting.
+- Automated Testing (fundamentals).
+- Manual Testing.
+- Performance Testing (fundamentals).
+- Performance Tuning (fundamentals).
+- Project Management & GitHub workflows.
+
+## 🤖 AI & Emerging Technologies
+
+- Local AI models.
+- AI-assisted development.
+- AI agent orchestration (currently learning).
+- Automation with AI.
+
+## 🔧 Other Technologies & Tools
+
+- Arduino.
+- IoT fundamentals.
+- LaTeX.
+- Swagger.
+- VS Code extension development (I did a fork customization).
+- Figma.
+- draw.io.
+- Adobe Photoshop.
+- Adobe Premiere Pro.
+- GIMP.
+- Blender (basic).
+
+## 🖥️ Technical Background
+
+- Computer Technician (since 2022).
+- Hardware and software troubleshooting.
+- Computer maintenance and configuration.
+- Networking fundamentals.
+- Technical support knowledge.
+- VMware and VirtualBox environments.
 
 ---
 
-# 📜 Certifications  
+## 🌍 Languages
 
-| Certificação | Organização |
+- 🇧🇷 **Portuguese:** Native.
+- 🇺🇸 **English:** B2 — Upper Intermediate.
+- 🇮🇹 **Italian:** Beginner — Currently learning.
+
+---
+
+## 🌱 Beyond Technology
+
+Having grown up in a rural environment, I have practical knowledge of agricultural activities and rural needs.
+
+I also have a personal interest in **meliponiculture (stingless bee keeping)**.
+
+---
+
+# 📜 Certifications & Activities
+
+| Certification / Activity | Organization |
 |-------------|-------------|
 | [Cybersecurity Essentials](https://www.credly.com/badges/030fc71a-ccbf-4051-9c84-252338db73e3/public_url) | Cisco |
 | [Fundamentos do Gerenciamento de Projetos Predictive](https://www.credly.com/badges/449e6c58-6545-45bc-9393-a9cbfc8f3873/public_url) | Project Management Institute |
 | [Introduction to IoT](https://www.credly.com/badges/2494ffb2-417e-4c37-9b2d-75ea339fd7b8/public_url) | Cisco |
 | [Red Hat OpenShift Development I: Introduction to Containers with Podman (DO188 - RHA) - Ver. 4.18](https://www.credly.com/badges/b6261671-9b7f-4606-8c43-dd61eb2c350c/public_url) | Red Hat |
 | [Red Hat OpenShift Administration I: Operating a Production Cluster (DO180 - RHA) - Ver. 4.18](https://www.credly.com/badges/4e6e61ca-4b94-4282-b3a6-91b3d88d6305/public_url) | Red Hat |
-| W12 certificate, advanced level B2 | Wizard |
+| W12 Certificate — Advanced Level B2 | Wizard |
 | LATINOWARE 22° | LATINOWARE |
-| SOLAMIGO extension project:SISTEMA DE GESTÃO PARA CONECTAR ENERGIA SOLAR E COMUNIDADE (MANAGEMENT SYSTEM TO CONNECT SOLAR ENERGY AND COMMUNITY) | IFC Videira |
+| SOLAMIGO Extension Project: SISTEMA DE GESTÃO PARA CONECTAR ENERGIA SOLAR E COMUNIDADE (MANAGEMENT SYSTEM TO CONNECT SOLAR ENERGY AND COMMUNITY) | IFC Videira |
 
 ---
 
