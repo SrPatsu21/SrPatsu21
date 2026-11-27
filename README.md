@@ -1,4 +1,4 @@
- <!-- Banner https://capsule-render.vercel.app/ -->
+<!-- Banner https://capsule-render.vercel.app/ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=2666bc&text=SrPatsu21&textBg=false&section=footer&reversal=true&fontAlign=50&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=75" />
 </p>
